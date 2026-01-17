@@ -13,7 +13,7 @@ export default config({
     (KEYSTATIC_STORAGE_MODE as "github") === "github"
       ? {
           kind: "github",
-          repo: `${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME}`,
+          repo: 'furinspace/web-jagoroster',
         }
       : {
           kind: "local",
